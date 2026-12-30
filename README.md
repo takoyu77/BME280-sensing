@@ -17,4 +17,4 @@ Pressure:    1018.4 hPa
 ```
 
 ## 関連記事
-- Qiita記事のURL（公開後に貼る）
+- https://qiita.com/takoyu77/items/2940b7694a40aa849ef1
